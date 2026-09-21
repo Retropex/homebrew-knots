@@ -1,9 +1,9 @@
 class Knots < Formula
   desc "Decentralized, peer to peer payment network"
   homepage "https://bitcoinknots.org/"
-  url "https://bitcoinknots.org/files/29.x/29.4.1.knots20260508/bitcoin-29.4.1.knots20260508.tar.gz"
-  version "29.4.1"
-  sha256 "da43e8c790bed9d8c432d07a10271084537dbd61de3ba0f7bd49f959adcb9b8f"
+  url "https://bitcoinknots.org/files/29.x/29.4.2.knots20260508/bitcoin-29.4.2.knots20260508.tar.gz"
+  version "29.4.2"
+  sha256 "11c0b99a82b8b1c9c29ab76d9b0507ce1017813665741627b3f3883a4c2f7a7f"
   license "MIT"
   head "https://github.com/bitcoinknots/bitcoin", branch: "29.x-knots"
 
