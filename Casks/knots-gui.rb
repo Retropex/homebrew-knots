@@ -1,11 +1,11 @@
 cask "knots-gui" do
     arch arm: "arm64", intel: "x86_64"
   
-    version "29.4.2"
-    sha256 arm:   "325d222cd02e2d5e678124d86adfc5f69ab3de6e278d49ba6385888ca2c99d9f",
-           intel: "225f6bfa7d674979b8cb987bb7168f7b02183d88a79b82846ebfab998f0516d9"
+    version "29.5.1"
+    sha256 arm:   "b8580ef4d64d626d47da71b60bb27d108c82f20dac490100913b21dba751c578",
+           intel: "109038608e94db0f7610a95388cc82ccca2c0ef06b1652c1ff84987386e45646"
   
-    url "https://bitcoinknots.org/files/29.x/29.4.2.knots20260508/bitcoin-29.4.2.knots20260508-#{arch}-apple-darwin.zip"
+    url "https://bitcoinknots.org/files/29.x/29.5.1.knots20260508/bitcoin-29.5.1.knots20260508-#{arch}-apple-darwin.zip"
     name "Bitcoin Knots"
     desc "Bitcoin node"
     homepage "https://bitcoinknots.org/"
